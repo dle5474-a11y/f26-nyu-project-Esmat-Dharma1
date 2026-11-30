@@ -142,10 +142,10 @@ if (selectedWord === word.name) {
     category.textContent = "Category: " + word.category;
     definition.textContent = word.definition;
 
-    definitionContainer.appendChild(definition);
     definitionContainer.appendChild(name);
     definitionContainer.appendChild(pronunciation);
     definitionContainer.appendChild(category);
+    definitionContainer.appendChild(definition);
 }
     // When the player clicks the button
     button.addEventListener("click", () => {
