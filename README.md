@@ -46,7 +46,7 @@ Tester's one-line takeaway (ask them at the end): The overall visual design feel
 PUNCH LIST
 
 MUST SHIP (aim for 3–5 items; note where each came from: story audit or user test)
-- Improve navigation after collecting a word. Add a clear button that allows players to continue their journey after collecting “Foggy.” (Source: User test — tester was unsure where to go next.)
+- Improve navigation after collecting a word. Add a clear signifier that allows players to continue their journey after collecting “Foggy.” (Source: User test — tester was unsure where to go next.)
 - Make story choices functional. Ensure players can select between at least two choices during the story. (Source: Story audit — Criterion 2 is partially complete.)
 - Have player choices influence the story. Create a simple interaction where selecting a choice changes the dialogue or what happens next. (Source: Story audit — Criterion 3 is missing.)
 
