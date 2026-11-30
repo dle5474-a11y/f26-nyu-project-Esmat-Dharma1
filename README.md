@@ -5,7 +5,7 @@
 
 USER STORY AUDIT
 
-MAIN STORY:
+MAIN STORY: As a middle school student with dyslexia, I want to make choices while reading a story so that I can feel more engaged and motivated to continue reading.
 
 Criterion 1: The player can read the story in short sections rather than seeing a large amount of text at once.
   Status ✅ 
@@ -22,11 +22,11 @@ Criterion 3: When the player selects a choice, the story changes based on their 
 
 USER TEST NOTES (filled in by the maker)
 Maker: Dharma Esmat
-Tester:
+Tester: Nate Chen
 
 Who the user is (one sentence): Middle-school students, particularly around 6th grade, with dyslexia who may find reading challenging or frustrating.
 
-Task 1 (full main story):
+Task 1 (full main story): 
   Completed?  Yes / With trouble / No
   Where they hesitated or got stuck:
   What they said they expected:
@@ -41,8 +41,22 @@ Task 3 (optional):
   Where they hesitated or got stuck:
   What they said they expected:
 
-Tester's one-line takeaway (ask them at the end):
-"The one thing I'd fix first is..."
+Tester's one-line takeaway (ask them at the end): The overall visual design feels consistent with the story, and the forest theme makes the experience feel more like an adventure than a vocabulary exercise. The general idea behind Wordfall is easy to understand, and the vocabulary page is also clear. The search function works well because users can search by either a word or its definition. The only part that confused me was what to do after collecting “Foggy.” The word appeared in my collection, but I wasn’t sure how to return to the story or continue to the word-selection step. The first thing I would improve is the transition after collecting a word, since the next step is currently unclear.
+
+PUNCH LIST
+
+MUST SHIP (aim for 3–5 items; note where each came from: story audit or user test)
+- Improve navigation after collecting a word. Add a clear button that allows players to continue their journey after collecting “Foggy.” (Source: User test — tester was unsure where to go next.)
+- Make story choices functional. Ensure players can select between at least two choices during the story. (Source: Story audit — Criterion 2 is partially complete.)
+- Have player choices influence the story. Create a simple interaction where selecting a choice changes the dialogue or what happens next. (Source: Story audit — Criterion 3 is missing.)
+
+NICE TO HAVE
+- Improve NPC dialogue interactions to make conversations feel more natural.
+- 
+
+CUT (item, then why)
+- Multiple branching storylines and endings: A fully developed branching narrative would require more time. Instead, I want to focus on creating a smaller experience where player choices still influence the story.
+- Additional NPCs and explorable environments: These would expand Wordfall’s world, but I want to prioritize completing and polishing the existing interactions before adding new content.
 ## Project Log
 ### Week 10 — [11/22/26]
 **Event Plan**
