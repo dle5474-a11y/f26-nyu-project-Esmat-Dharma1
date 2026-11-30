@@ -89,7 +89,7 @@ if (searchInput) {
 
 }
 
-// render: draws the vocabulary buttons, highlights the selected word, and shows its details
+
 // Does the word's name or definition contain the search text? Returns true or false.
 function matchesSearch(word) {
 
@@ -98,6 +98,7 @@ function matchesSearch(word) {
     return text.includes(searchText.toLowerCase().trim());
 
 }
+// render: draws the vocabulary buttons, highlights the selected word, and shows its details
 function render() { 
 
 // Clear the old vocabulary buttons before redrawing
