@@ -216,6 +216,8 @@ function renderFoggy() {
     });
 
 }
+
+
 // State: remembers whether the cat's dialogue is open
 let catSpeaking = false;
 
