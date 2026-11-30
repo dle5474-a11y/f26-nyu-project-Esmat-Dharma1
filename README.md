@@ -3,6 +3,35 @@
 **Latest mockups:** https://www.figma.com/design/GRxZ0VxuXMWeqFewEfSPhx/DharmaEsmat_Assignment4_Mockups.pdf?node-id=0-1&t=taWvDZ1c32jbhtnM-1
 **Live site:** https://special-palm-tree-775prq97wg953xp4j-5500.app.github.dev/
 
+### Week 11 — 11/29/26
+
+**Main user story:** As a middle school student with dyslexia, I want to make choices while reading a story so that I can feel more engaged and motivated to continue reading.
+**Live page:** https://special-palm-tree-775prq97wg953xp4j-5500.app.github.dev/
+
+**Punch list results**
+- Must-ship items finished:
+ unfortunetly this things that I planned on changing did not happen one thing that I was having a hard time with was changing the html pages I accidently created a bug where clciking in the cat takes me to a different html file I was wondering if you have any advice on this thank you. my next step is to actually create the oen choice for now here is my list on planned shipped items 
+ - Improve navigation after collecting a word. Add a clear signifier that allows players to continue their journey after collecting “Foggy.” (Source: User test — tester was unsure where to go next.)
+- Make story choices functional. Ensure players can select between at least two choices during the story. (Source: Story audit — Criterion 2 is partially complete.)
+- Have player choices influence the story. Create a simple interaction where selecting a choice changes the dialogue or what happens next. (Source: Story audit — Criterion 3 is missing.)
+
+- Items I cut, and why:
+- Multiple branching storylines and endings: A fully developed branching narrative would require more time. Instead, I want to focus on creating a smaller experience where player choices still influence the story.
+- Additional NPCs and explorable environments: These would expand Wordfall’s world, but I want to prioritize completing and polishing the existing interactions before adding new content.
+
+**What my user test showed:** What did your tester struggle with, and what did you change because of it?
+During my peer user test over Zoom, my tester responded positively to Wordfall’s visual design and forest theme. They mentioned that the experience felt more like an adventure than a traditional vocabulary exercise. They also found the vocabulary collection page easy to understand and appreciated being able to search for words using either their names or definitions.
+
+However, one issue they identified was the transition after collecting Foggy. Although the word was successfully collected, they weren’t sure how to continue the story or return to Kirbs. Based on this feedback, I began working on improving the navigation between the Explore and Choose Word pages using Kirbs as a guide. This helped me recognize the importance of making the next step clear to players without relying on additional instructions.
+
+**What changed since my Week 4 mockup, and why (if anything):**
+**The hardest problem this semester, and how I solved it:**
+One of the hardest challenges was understanding how JavaScript state, event listeners, and render functions work together. Initially, I struggled with understanding how a player’s actions could change what appeared on the page without manually updating multiple elements. Through Assignments 8–10, I gradually learned how to use state variables to remember player actions and render functions to update the interface. Breaking down the code into smaller steps, testing individual interactions, and debugging errors helped me better understand how JavaScript connects to HTML.
+
+**What I'd build next if I had more time:**
+If I had more time, I would focus on developing Wordfall into a more complete narrative adventure. I would improve the transitions between meeting Kirbs, exploring the forest, collecting vocabulary, and restoring missing dialogue. I would also like to implement more meaningful branching choices where the words players select influence the story and environment.
+**AI use:** I used ChatGPT throughout the semester as a learning and debugging tool to help me understand HTML, CSS, and JavaScript concepts. 
+
 USER STORY AUDIT
 
 MAIN STORY: As a middle school student with dyslexia, I want to make choices while reading a story so that I can feel more engaged and motivated to continue reading.
