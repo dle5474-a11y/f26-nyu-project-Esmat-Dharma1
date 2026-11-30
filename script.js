@@ -217,7 +217,19 @@ function renderFoggy() {
 
 }
 
+// Find the cat on the Explore page
+const exploreCat = document.getElementById("explore-cat");
 
+// Kirbs guides the player based on whether Foggy is collected
+if (exploreCat) {
+    exploreCat.addEventListener("click", () => {
+        if (wordCollected === true) {
+            window.location.href = "choose-word.html";
+        } else {
+            window.location.href = "meet-npc.html";
+        }
+    });
+}
 // State: remembers whether the cat's dialogue is open
 let catSpeaking = false;
 
