@@ -226,7 +226,7 @@ const catDialogue = document.getElementById("dialogue");
 // renderCat: shows or hides the cat's dialogue based on state
 function renderCat() {
     if (catButton && catDialogue) {
-        catDialogue.hidden = !catSpeaking;
+        catDialogue.style.visibility = catSpeaking ? "visible" : "hidden";
         catButton.setAttribute("aria-expanded", String(catSpeaking));
     }
 }
