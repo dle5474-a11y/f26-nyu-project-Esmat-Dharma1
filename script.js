@@ -178,6 +178,7 @@ if (shown === 0) {
 render();
 // Find the Foggy button and collection message
 const foggyButton = document.getElementById("collect-foggy");
+const continueExploring = document.getElementById("continue-exploring");
 const collectionMessage = document.getElementById("collection-message");
 
 if (foggyButton && collectionMessage) {
@@ -187,6 +188,10 @@ let alreadyCollectedClicked = false;
 function renderFoggy() {
    if (wordCollected === true) {
     foggyButton.textContent = "✓ Foggy Collected";
+    // Show the Continue Exploring link after collecting Foggy
+if (continueExploring) {
+    continueExploring.hidden = false;
+}
 
     if (alreadyCollectedClicked === true) {
         collectionMessage.textContent = "You already collected Foggy!";
