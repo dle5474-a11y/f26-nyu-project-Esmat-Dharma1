@@ -911,4 +911,26 @@ body:has(#word-collection) {
     height: auto;
     display: block;
     margin: 0 auto;
+    animation: bookFloat 3s ease-in-out infinite;
+}
+
+/* Gently float the book to show that it is interactive */
+@keyframes bookFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .open-book {
+        animation: none;
+    }
+}
+/* Show that the book is clickable */
+.open-book:hover {
+    cursor: pointer;
 }
