@@ -284,14 +284,17 @@ if (chooseFoggy && chooseBroken && chooseDark) {
 // Updates Kirbs's dialogue based on the chosen word
 function renderChosenWord() {
     const kirbsDialogue = document.getElementById("kirbs-dialogue");
+    const continueStory = document.getElementById("continue-story");
 
     if (kirbsDialogue) {
         if (chosenWord === "Foggy") {
             kirbsDialogue.textContent =
                 "Meow! I was heading to the village, but the path is so foggy. Thank you for helping me!";
+            continueStory.hidden = false;
         } else {
             kirbsDialogue.textContent =
                 "Hmm, I dont think that's what im trying to say";
+            continueStory.hidden = true;
         }
     }
 }
