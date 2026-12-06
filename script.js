@@ -289,7 +289,7 @@ function renderChosenWord() {
     if (kirbsDialogue) {
         if (chosenWord === "Foggy") {
             kirbsDialogue.textContent =
-                "Meow! I was heading to the village, but the path is so foggy. Thank you for helping me!";
+                "Meow! I was heading to the village, but the path is so foggy.";
             continueStory.hidden = false;
         } else {
             kirbsDialogue.textContent =
