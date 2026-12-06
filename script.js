@@ -250,3 +250,43 @@ if (catButton && catDialogue) {
     // Draw the dialogue when the page first loads
     renderCat();
 }
+// State: remembers which word the player choooses for Kirbs 
+let chosenWord = null;
+// Find the three word choice buttons
+const chooseFoggy = document.getElementById("choose-foggy");
+const chooseBroken = document.getElementById("choose-broken");
+const chooseDark = document.getElementById("choose-dark");
+
+// Clicking a word updates the player's choice
+if (chooseFoggy && chooseBroken && chooseDark) {
+
+    chooseFoggy.addEventListener("click", () => {
+        chosenWord = "Foggy";
+        renderChosenWord();
+    });
+
+    chooseBroken.addEventListener("click", () => {
+        chosenWord = "Broken";
+        renderChosenWord();
+    });
+
+    chooseDark.addEventListener("click", () => {
+        chosenWord = "Dark";
+        renderChosenWord();
+    });
+
+}
+// Updates Kirbs's dialogue based on the chosen word
+function renderChosenWord() {
+    const kirbsDialogue = document.getElementById("kirbs-dialogue");
+
+    if (kirbsDialogue) {
+        if (chosenWord === "Foggy") {
+            kirbsDialogue.textContent =
+                "Meow! I was heading to the village, but the path is so foggy. Thank you for helping me!";
+        } else {
+            kirbsDialogue.textContent =
+                "Hmm, I dont think that's what im trying to say";
+        }
+    }
+}
