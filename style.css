@@ -681,11 +681,11 @@ body:has(#word-collection) {
         grid-template-columns: repeat(3, minmax(0, 1fr));
 
         grid-template-areas:
-            "title title book"
-            ". . pathway"
-            ". . dialogue"
-            "cottage player npc"
-            "choices choices choices";
+        "title title book"
+        ". . pathway"
+        "cottage player npc"
+        ". . dialogue"
+    "choices choices choices";
 
         gap: 24px;
     }
@@ -879,9 +879,10 @@ body:has(#word-collection) {
     height: auto;
 }
 
-.story-grid #dialogue {
+.choose-word-grid #dialogue {
+
     grid-area: dialogue;
-    justify-self: center;
+    justify-self: end;
     align-self: end;
     width: 100%;
     max-width: 280px;
