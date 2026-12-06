@@ -904,3 +904,11 @@ body:has(#word-collection) {
     background-color: var(--background);
     color: var(--text);
 }
+/* Make the open Word Collection book smaller */
+.open-book {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
