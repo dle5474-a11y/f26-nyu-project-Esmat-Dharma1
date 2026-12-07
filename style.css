@@ -879,7 +879,7 @@ body:has(#word-collection) {
     height: auto;
 }
 
-.choose-word-grid #dialogue {
+.story-grid #dialogue {
 
     grid-area: dialogue;
     justify-self: end;
