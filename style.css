@@ -939,3 +939,16 @@ body:has(#word-collection) {
 body.home-page {
     text-align: center;
 }
+/* Start Adventure button animation */
+
+.start-button {
+    transition: transform 0.3s ease, 
+                box-shadow 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.start-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(107, 142, 90, 0.6);
+    background-color: #789064;
+}
